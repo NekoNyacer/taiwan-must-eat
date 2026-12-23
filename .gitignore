@@ -1,0 +1,6 @@
+node_modules
+dist
+.DS_Store
+*.local
+# Rebuilt from fonts/ by scripts/subset-fonts.mjs on every dev start and build
+src/assets/fonts/*.woff2

@@ -1,0 +1,122 @@
+@font-face {
+  font-family: Huninn;
+  src: url('./assets/fonts/huninn.woff2') format('woff2');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Asap;
+  src: url('./assets/fonts/asap.woff2') format('woff2');
+  font-weight: 400 800;
+  font-stretch: 75% 100%;
+  font-display: swap;
+}
+
+:root {
+  --tile: #cadfd3;
+  --grout: #d6e7dd;
+  --ground: #deebe3;
+  --card: #fff;
+  --bottle: #0d4433;
+  --ink: #17362c;
+  --ink-soft: #48655a;
+  --pearl: #3b1d12;
+  --slip: #fde3e6;
+  --slip-line: #e9a3ad;
+
+  --edge: max(16px, env(safe-area-inset-left));
+  --tabs-height: calc(60px + env(safe-area-inset-bottom));
+
+  color-scheme: light;
+}
+
+/* Lightbox signs. Each kind of shop has the colours its real signs tend to have. */
+[data-category='night-market'] { --sign: #d5182b; --letter: #ffe24d; --side: #8e0d1b; }
+[data-category='rice-noodles'] { --sign: #ffc61a; --letter: #b80f1c; --side: #b98500; }
+[data-category='soups-sides'] { --sign: #0b7a4b; --letter: #fff; --side: #054a2d; }
+[data-category='breakfast'] { --sign: #fff; --letter: #1c3f9b; --side: #9fb0ad; }
+[data-category='sweets'] { --sign: #e0447f; --letter: #fff; --side: #97204d; }
+[data-category='drinks'] { --sign: #124fb3; --letter: #ffe24d; --side: #082f70; }
+
+/* Shared by the dare picker and the cards. */
+[data-dare='1'] { --dare: #17935a; }
+[data-dare='2'] { --dare: #6f9e17; }
+[data-dare='3'] { --dare: #dc9a00; }
+[data-dare='4'] { --dare: #e4600a; }
+[data-dare='5'] { --dare: #d5182b; }
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font: 400 17px/1.45 Asap, Huninn, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+  overflow-x: clip;
+}
+
+h1, h2, h3, p, ul, fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  color: inherit;
+}
+
+button, input {
+  font: inherit;
+  color: inherit;
+}
+
+a, button, label {
+  touch-action: manipulation;
+}
+
+:focus-visible {
+  outline: 3px solid var(--bottle);
+  outline-offset: 3px;
+}
+
+.zh {
+  font-family: Huninn, 'PingFang TC', 'Noto Sans TC', sans-serif;
+  font-weight: 400;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 180ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}

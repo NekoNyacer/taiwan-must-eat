@@ -1,0 +1,28 @@
+{
+  "name": "taiwan-must-eat",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "fonts": "node scripts/subset-fonts.mjs",
+    "photos": "node scripts/fetch-photos.mjs",
+    "predev": "npm run fonts",
+    "dev": "vite --host",
+    "prebuild": "npm run fonts",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "check": "svelte-check --tsconfig ./tsconfig.json",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^7.4.0",
+    "@types/node": "^26.6.12",
+    "sharp": "^0.35.6",
+    "subset-font": "^2.10.0",
+    "svelte": "^5.63.0",
+    "svelte-check": "^4.8.2",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  }
+}
