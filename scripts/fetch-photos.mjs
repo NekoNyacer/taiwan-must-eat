@@ -23,11 +23,14 @@ const plain = (html = '') =>
   html.replace(/<[^>]*>/g, '').replace(/&amp;/g, '&').replace(/&#0?39;/g, "'").replace(/&quot;/g, '"')
     .replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
 
+// Wikimedia refuses download scripts that do not say how to reach their owner.
+const userAgent = 'photo-fetch-script/1.0 (https://github.com/NekoNyacer/taiwan-must-eat)';
+
 /** curl, because it follows the machine's proxy settings and Node's fetch does not. */
 async function get(url) {
   const { stdout } = await run(
     'curl',
-    ['-sSfL', '--retry', '4', '--retry-delay', '3', '-A', 'taiwan-must-eat-photo-script/1.0', url],
+    ['-sSfL', '--retry', '4', '-A', userAgent, url],
     { encoding: 'buffer', maxBuffer: 64 * 1024 * 1024 },
   );
   return stdout;
