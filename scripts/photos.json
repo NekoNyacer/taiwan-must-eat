@@ -225,12 +225,12 @@
     ]
   },
   "papaya-milk": {
-    "file": "202001 A cup of papaya milk bought at Liouho Night Market, Kaohsiung.jpg",
+    "file": "Papaya Milk and Watermelon Milk at Beigang, Yunlin, Taiwan.jpg",
     "crop": [
+      0,
       0.2,
-      0.34,
-      0.5,
-      0.533
+      1,
+      0.6
     ]
   },
   "peanut-ice-cream-roll": {
@@ -393,6 +393,15 @@
       0.22,
       0.6,
       0.64
+    ]
+  },
+  "sugarcane-juice": {
+    "file": "六合夜市 2.jpg",
+    "crop": [
+      0.28,
+      0.08,
+      0.7,
+      0.747
     ]
   },
   "sweet-potato-balls": {
