@@ -14,7 +14,15 @@
 <article aria-labelledby="{food.id}-name">
   <div class="photo">
     {#if photo}
-      <img src={photo} alt={(!ownPhoto && stand?.en) || food.en} width="900" height="720" loading="lazy" decoding="async" />
+      <img
+        src={photo}
+        class:full-photo={ownPhoto ? food.showFullPhoto : stand?.showFullPhoto}
+        alt={(!ownPhoto && stand?.en) || food.en}
+        width="900"
+        height="720"
+        loading="lazy"
+        decoding="async"
+      />
     {/if}
     {#if food.tag}<p class="tag">{food.tag}</p>{/if}
   </div>
@@ -104,6 +112,11 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
+  }
+
+  img.full-photo {
+    object-fit: contain;
+    background: #fff;
   }
 
   .sign {

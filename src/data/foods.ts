@@ -9,7 +9,7 @@ export interface Shop {
 }
 
 export interface Food {
-  /** Also the photo's file name: src/assets/foods/<id>.webp */
+  /** Also the base name of the photo in src/assets/foods. */
   id: string;
   category: CategoryId;
   zh: string;
@@ -30,6 +30,8 @@ export interface Food {
   tag?: string;
   /** Without a photo of its own, borrow this dish's photo. The card says so. */
   photoOf?: string;
+  /** Fit the entire photo inside the card when cropping would hide details. */
+  showFullPhoto?: boolean;
   /** What to search on Google Maps when `zh` alone finds the wrong places. */
   mapQuery?: string;
 }
@@ -147,6 +149,7 @@ export const foods: Food[] = [
   },
   {
     id: 'grilled-squid',
+    showFullPhoto: true,
     category: 'night-market',
     zh: '烤魷魚',
     pinyin: 'kǎo yóuyú',
@@ -179,6 +182,7 @@ export const foods: Food[] = [
   },
   {
     id: 'duck-head',
+    showFullPhoto: true,
     category: 'night-market',
     zh: '東山鴨頭',
     pinyin: 'Dōngshān yātóu',
@@ -513,6 +517,7 @@ export const foods: Food[] = [
   // ───────────── 飲料 ─────────────
   {
     id: 'bubble-tea',
+    showFullPhoto: true,
     category: 'drinks',
     zh: '珍珠奶茶',
     pinyin: 'zhēnzhū nǎichá',
@@ -529,6 +534,7 @@ export const foods: Food[] = [
   },
   {
     id: 'four-seasons-tea',
+    showFullPhoto: true,
     category: 'drinks',
     zh: '四季春珍波椰',
     pinyin: 'sìjìchūn zhēnbōyé',
@@ -541,6 +547,7 @@ export const foods: Food[] = [
   },
   {
     id: 'papaya-milk',
+    showFullPhoto: true,
     category: 'drinks',
     zh: '木瓜牛奶',
     pinyin: 'mùguā niúnǎi',
@@ -553,6 +560,7 @@ export const foods: Food[] = [
   },
   {
     id: 'winter-melon-tea',
+    showFullPhoto: true,
     category: 'drinks',
     zh: '冬瓜茶',
     pinyin: 'dōngguā chá',

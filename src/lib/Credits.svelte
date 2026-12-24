@@ -13,7 +13,7 @@
   {#if credited.length}
     <details>
       <summary>Photo credits</summary>
-      <p>The photos come from Wikimedia Commons. They have been cropped and resized.</p>
+      <p>The Wikimedia Commons photos listed here have been cropped and resized.</p>
       <ul>
         {#each credited as food (food.id)}
           {@const credit = photoCredits[food.id]}

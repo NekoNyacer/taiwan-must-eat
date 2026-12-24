@@ -26,15 +26,6 @@
       0.7595
     ]
   },
-  "bubble-tea": {
-    "file": "50 Lan Bubble Tea 20061226.jpg",
-    "crop": [
-      0,
-      0.3,
-      1,
-      0.6
-    ]
-  },
   "century-egg-tofu": {
     "file": "Pidan doufu by datatw in Taiwan.jpg",
     "crop": [
@@ -62,15 +53,6 @@
       0.3
     ]
   },
-  "duck-head": {
-    "file": "2010-02-19 Dongshan Duck Head in Tainan City, Taiwan.jpg",
-    "crop": [
-      0,
-      0.05,
-      1,
-      0.6
-    ]
-  },
   "egg-crepe": {
     "file": "Dànbǐng.jpg",
     "crop": [
@@ -78,15 +60,6 @@
       0.28,
       0.85,
       0.544
-    ]
-  },
-  "formosa-chang": {
-    "file": "Fragpork Rice from Formosa Chang 20140727 1.jpg",
-    "crop": [
-      0.05,
-      0.08,
-      0.86,
-      0.9173
     ]
   },
   "four-herb-soup": {
@@ -113,33 +86,6 @@
       0.03,
       0,
       0.8333,
-      1
-    ]
-  },
-  "grass-jelly": {
-    "file": "Grass Jelly with Taro Balls, Sweet Potato and Pearl.jpg",
-    "crop": [
-      0.14,
-      0,
-      0.619,
-      0.88
-    ]
-  },
-  "grilled-squid": {
-    "file": "Tamsui Squid Snacks - Flickr - Anthony Surace.jpg",
-    "crop": [
-      0.27,
-      0.03,
-      0.49,
-      0.697
-    ]
-  },
-  "herbal-ribs": {
-    "file": "藥燉排骨.JPG",
-    "crop": [
-      0.0625,
-      0,
-      0.9375,
       1
     ]
   },
@@ -195,15 +141,6 @@
       0.1,
       0.8,
       0.853
-    ]
-  },
-  "papaya-milk": {
-    "file": "Papaya Milk and Watermelon Milk at Beigang, Yunlin, Taiwan.jpg",
-    "crop": [
-      0,
-      0.2,
-      1,
-      0.6
     ]
   },
   "peanut-ice-cream-roll": {
@@ -284,15 +221,6 @@
       0.04,
       0,
       0.87,
-      1
-    ]
-  },
-  "sausage-in-sausage": {
-    "file": "Small sausage in large sausage 2004-09-05.jpg",
-    "crop": [
-      0.05,
-      0,
-      0.898,
       1
     ]
   },
@@ -438,15 +366,6 @@
       0.25,
       0.62,
       0.745
-    ]
-  },
-  "winter-melon-tea": {
-    "file": "White Gourd and White Gourd Drink.JPG",
-    "crop": [
-      0.1,
-      0.04,
-      0.9,
-      0.96
     ]
   }
 }
