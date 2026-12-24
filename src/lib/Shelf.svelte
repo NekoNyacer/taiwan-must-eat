@@ -22,7 +22,7 @@
     {#if hiddenCount}
       <button type="button" onclick={onShowAll}>Show {hiddenCount} braver</button>
     {:else}
-      <span class="count">{total} dishes</span>
+      <span class="count">{total} {category.id === 'restaurants' ? 'places' : 'dishes'}</span>
     {/if}
   </div>
 
@@ -33,7 +33,7 @@
       {/each}
     </ul>
   {:else}
-    <p>Nothing here at this level. Go one step braver to see these dishes.</p>
+    <p>Nothing here at this level. Go one step braver to see more.</p>
   {/if}
 </section>
 

@@ -15,6 +15,12 @@
 :root {
   --tile: #cadfd3;
   --grout: #d6e7dd;
+  /* The small glazed tiles that cover half the buildings in Taiwan. */
+  --tiles:
+    linear-gradient(var(--grout) 0 0) 0 0 / 34px 2px repeat-x,
+    repeating-linear-gradient(var(--grout) 0 2px, transparent 2px 15px),
+    repeating-linear-gradient(90deg, var(--grout) 0 2px, transparent 2px 34px),
+    var(--tile);
   --ground: #deebe3;
   --card: #fff;
   --bottle: #0d4433;
@@ -37,6 +43,7 @@
 [data-category='breakfast'] { --sign: #fff; --letter: #1c3f9b; --side: #9fb0ad; }
 [data-category='sweets'] { --sign: #e0447f; --letter: #fff; --side: #97204d; }
 [data-category='drinks'] { --sign: #124fb3; --letter: #ffe24d; --side: #082f70; }
+[data-category='restaurants'] { --sign: #7a1f2b; --letter: #ffdf9e; --side: #45101a; --stroke: 0.01em; /* 鬍鬚 and 鼎豐 clog when bold */ }
 
 /* Shared by the dare picker and the cards. */
 [data-dare='1'] { --dare: #17935a; }
@@ -95,7 +102,7 @@ a, button, label {
 }
 
 .zh {
-  font-family: Huninn, 'PingFang TC', 'Noto Sans TC', sans-serif;
+  font-family: Huninn, Asap, 'PingFang TC', 'Noto Sans TC', sans-serif;
   font-weight: 400;
 }
 

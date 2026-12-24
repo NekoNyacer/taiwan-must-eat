@@ -21,7 +21,7 @@ const photoFile = (id) => new URL(`src/assets/foods/${id}.webp`, root);
 const exists = (url) => access(url).then(() => true, () => false);
 const plain = (html = '') =>
   html.replace(/<[^>]*>/g, '').replace(/&amp;/g, '&').replace(/&#0?39;/g, "'").replace(/&quot;/g, '"')
-    .replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
+    .replace(/&nbsp;/g, ' ').replaceAll('\u200b', '').replace(/\s+/g, ' ').trim();
 
 // Wikimedia refuses download scripts that do not say how to reach their owner.
 const userAgent = 'photo-fetch-script/1.0 (https://github.com/NekoNyacer/taiwan-must-eat)';
@@ -67,11 +67,15 @@ for (const [id, { file, crop }] of Object.entries(list)) {
     .toFile(photoFile(id).pathname);
 
   const meta = info.extmetadata;
+  // The GFDL asks for its full text to travel with the photo, so the site carries a copy.
+  const licenseUrl = meta.LicenseShortName?.value.startsWith('GFDL')
+    ? 'licenses/gfdl-1.3.txt'
+    : meta.LicenseUrl?.value;
   credits[id] = {
     title: file.replace(/\.\w+$/, '').replaceAll('_', ' '),
     author: plain(meta.Artist?.value) || 'Unknown author',
     license: meta.LicenseShortName?.value ?? 'See source',
-    ...(meta.LicenseUrl && { licenseUrl: meta.LicenseUrl.value }),
+    ...(licenseUrl && { licenseUrl }),
     source: info.descriptionurl,
   };
   console.log(`${id}: ${credits[id].author}, ${credits[id].license}`);

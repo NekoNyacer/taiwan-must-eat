@@ -1,1 +1,470 @@
-{}
+{
+  "aiyu-jelly": {
+    "file": "Aiyu jelly by abon in Taiwan.jpg",
+    "crop": [
+      0.1,
+      0,
+      0.831,
+      1
+    ]
+  },
+  "beef-noodle-soup": {
+    "file": "Taiwanese Beef Noodle Soup.jpg",
+    "crop": [
+      0,
+      0.18,
+      1,
+      0.6
+    ]
+  },
+  "braised-pork-rice": {
+    "file": "Lurou fan(Taiwanese cuisine).jpg",
+    "crop": [
+      0.03,
+      0.22,
+      0.95,
+      0.7595
+    ]
+  },
+  "bubble-tea": {
+    "file": "Pearl Milk Tea in Chun Shui Tang.jpg",
+    "crop": [
+      0.05,
+      0.2,
+      0.95,
+      0.57
+    ]
+  },
+  "century-egg-tofu": {
+    "file": "Pidan doufu by datatw in Taiwan.jpg",
+    "crop": [
+      0.04,
+      0.09,
+      0.85,
+      0.907
+    ]
+  },
+  "chicken-cutlet": {
+    "file": "Fried chicken steak at Shilin Market 20070729.jpg",
+    "crop": [
+      0.0625,
+      0,
+      0.9375,
+      1
+    ]
+  },
+  "coffin-bread": {
+    "file": "Coffin sandwich, Dec 06.JPG",
+    "crop": [
+      0.03,
+      0,
+      0.9375,
+      1
+    ]
+  },
+  "danzai-noodles": {
+    "file": "Danzi noodle, Tainan, Taiwan.jpg",
+    "crop": [
+      0.16,
+      0,
+      0.82,
+      0.875
+    ]
+  },
+  "din-tai-fung": {
+    "file": "TW 台灣 Taiwan 台北 Taipei 大安區 Da'An 信義路二段 Xinyi Road 鼎泰豐 Din Tai Fung Restaurant food March 2024 R12S 125.jpg",
+    "crop": [
+      0.5,
+      0.575,
+      0.5,
+      0.3
+    ]
+  },
+  "du-hsiao-yueh": {
+    "file": "Danzi noodle, Tainan, Taiwan.jpg",
+    "crop": [
+      0.3,
+      0.1,
+      0.6,
+      0.64
+    ]
+  },
+  "duck-head": {
+    "file": "2010-02-19 Dongshan Duck Head in Tainan City, Taiwan.jpg",
+    "crop": [
+      0,
+      0.05,
+      1,
+      0.6
+    ]
+  },
+  "egg-crepe": {
+    "file": "Dànbǐng.jpg",
+    "crop": [
+      0.12,
+      0.28,
+      0.85,
+      0.544
+    ]
+  },
+  "formosa-chang": {
+    "file": "Fragpork Rice from Formosa Chang 20140727 1.jpg",
+    "crop": [
+      0.05,
+      0.08,
+      0.86,
+      0.9173
+    ]
+  },
+  "four-herb-soup": {
+    "file": "ShiShenTang.JPG",
+    "crop": [
+      0.04,
+      0.02,
+      0.9,
+      0.96
+    ]
+  },
+  "fresh-spring-roll": {
+    "file": "Taiwanese spring roll.jpg",
+    "crop": [
+      0.08,
+      0.01,
+      0.9,
+      0.983
+    ]
+  },
+  "fu-hang": {
+    "file": "Doujiang and youtiao Taipei.jpg",
+    "crop": [
+      0.03,
+      0,
+      0.8333,
+      1
+    ]
+  },
+  "grass-jelly": {
+    "file": "Grass Jelly with Taro Balls, Sweet Potato and Pearl.jpg",
+    "crop": [
+      0.14,
+      0,
+      0.619,
+      0.88
+    ]
+  },
+  "grilled-squid": {
+    "file": "Tamsui Squid Snacks - Flickr - Anthony Surace.jpg",
+    "crop": [
+      0.27,
+      0.03,
+      0.49,
+      0.697
+    ]
+  },
+  "herbal-ribs": {
+    "file": "藥燉排骨.JPG",
+    "crop": [
+      0.0625,
+      0,
+      0.9375,
+      1
+    ]
+  },
+  "herbal-tea": {
+    "file": "德安青草店.2023-09-01.jpg",
+    "crop": [
+      0,
+      0,
+      0.716,
+      1
+    ]
+  },
+  "lu-wei": {
+    "file": "Lu wei (dou gan and tian bu la) - Tainan, Taiwan (2026).jpg",
+    "crop": [
+      0.27,
+      0,
+      0.703,
+      1
+    ]
+  },
+  "mango-ice": {
+    "file": "Mango shaved ice Taipei.jpg",
+    "crop": [
+      0.03,
+      0,
+      0.9375,
+      1
+    ]
+  },
+  "oyster-omelette": {
+    "file": "Oysterpanfry TW.jpg",
+    "crop": [
+      0.03,
+      0.01,
+      0.92,
+      0.981
+    ]
+  },
+  "oyster-vermicelli": {
+    "file": "Oyster Vermicelli.jpg",
+    "crop": [
+      0,
+      0.1,
+      1,
+      0.6
+    ]
+  },
+  "pan-fried-buns": {
+    "file": "Taipei shilin shuijianbao.jpg",
+    "crop": [
+      0.15,
+      0.1,
+      0.8,
+      0.853
+    ]
+  },
+  "papaya-milk": {
+    "file": "202001 A cup of papaya milk bought at Liouho Night Market, Kaohsiung.jpg",
+    "crop": [
+      0.2,
+      0.34,
+      0.5,
+      0.533
+    ]
+  },
+  "peanut-ice-cream-roll": {
+    "file": "A-Zhu Peanut Ice Cream Roll, Jiufen Old Street, 2024.jpg",
+    "crop": [
+      0.13,
+      0.08,
+      0.75,
+      0.8
+    ]
+  },
+  "pepper-bun": {
+    "file": "Hujiaobing with filling.jpg",
+    "crop": [
+      0.2,
+      0.12,
+      0.66,
+      0.704
+    ]
+  },
+  "pigs-blood-cake": {
+    "file": "寧夏夜市豬血糕 20191226.jpg",
+    "crop": [
+      0.06,
+      0.08,
+      0.85,
+      0.907
+    ]
+  },
+  "pineapple-cake": {
+    "file": "鳳梨酥.jpg",
+    "crop": [
+      0.18,
+      0,
+      0.703,
+      1
+    ]
+  },
+  "popcorn-chicken": {
+    "file": "Yansuji, Taiwanese karaage.jpg",
+    "crop": [
+      0.26,
+      0.339,
+      0.62,
+      0.661
+    ]
+  },
+  "pork-ball-soup": {
+    "file": "Gongwantan.JPG",
+    "crop": [
+      0.1,
+      0.06,
+      0.78,
+      0.9363
+    ]
+  },
+  "pork-belly-bun": {
+    "file": "Gua bao pork bun, Taipei, March 2026.jpg",
+    "crop": [
+      0,
+      0.39,
+      0.9,
+      0.54
+    ]
+  },
+  "radish-cake": {
+    "file": "Sliced pan-fried turnip cake with a sandwich as breakfast in Taiwan 19970330.jpg",
+    "crop": [
+      0.15,
+      0.39,
+      0.72,
+      0.4806
+    ]
+  },
+  "rice-roll": {
+    "file": "CiFanTuan2.jpg",
+    "crop": [
+      0.04,
+      0,
+      0.87,
+      1
+    ]
+  },
+  "sausage-in-sausage": {
+    "file": "Small sausage in large sausage 2004-09-05.jpg",
+    "crop": [
+      0.05,
+      0,
+      0.898,
+      1
+    ]
+  },
+  "savoury-rice-pudding": {
+    "file": "Savory rice pudding in Tainan.jpg",
+    "crop": [
+      0.25,
+      0.03,
+      0.75,
+      0.8
+    ]
+  },
+  "savoury-soy-milk": {
+    "file": "Savory Soy Milk with Chinese Donut (4238074247).jpg",
+    "crop": [
+      0,
+      0.25,
+      1,
+      0.6
+    ]
+  },
+  "scallion-pancake": {
+    "file": "Spring onion pancake 2013.JPG",
+    "crop": [
+      0.02,
+      0,
+      0.9375,
+      1
+    ]
+  },
+  "sesame-flatbread": {
+    "file": "Taipei breakfast with fresh soymilk 20071023.jpg",
+    "crop": [
+      0.05,
+      0.06,
+      0.95,
+      0.94
+    ]
+  },
+  "shin-yeh": {
+    "file": "Shin Yeh Taiwanese Cusine in Chinese New Year 20160211.JPG",
+    "crop": [
+      0.4,
+      0.19,
+      0.6,
+      0.36
+    ]
+  },
+  "soup-dumplings": {
+    "file": "TW 台灣 Taiwan 台北 Taipei 大安區 Da'An 信義路二段 Xinyi Road 鼎泰豐 Din Tai Fung Restaurant food March 2024 R12S 121.jpg",
+    "crop": [
+      0.08,
+      0.02,
+      0.85,
+      0.907
+    ]
+  },
+  "spicy-duck-blood": {
+    "file": "Duck blood as food.jpg",
+    "crop": [
+      0,
+      0.02,
+      1,
+      0.957
+    ]
+  },
+  "stinky-tofu": {
+    "file": "Stinky tofu at the Xincheng Night Market.jpg",
+    "crop": [
+      0.14,
+      0.22,
+      0.6,
+      0.64
+    ]
+  },
+  "sweet-potato-balls": {
+    "file": "地瓜球.jpg",
+    "crop": [
+      0.14,
+      0,
+      0.703,
+      1
+    ]
+  },
+  "taiwanese-meatball": {
+    "file": "Bawan.jpg",
+    "crop": [
+      0.05,
+      0.33,
+      0.9,
+      0.5518
+    ]
+  },
+  "taro-balls": {
+    "file": "Lai A-Po Taro Balls Jiufen taro balls.jpg",
+    "crop": [
+      0.12,
+      0.05,
+      0.8,
+      0.853
+    ]
+  },
+  "tofu-pudding": {
+    "file": "Douhua dessert.jpg",
+    "crop": [
+      0,
+      0.17,
+      1,
+      0.773
+    ]
+  },
+  "tube-rice-pudding": {
+    "file": "筒仔米糕, 何家排骨酥, 台北 (14330790184).jpg",
+    "crop": [
+      0.0625,
+      0,
+      0.9375,
+      1
+    ]
+  },
+  "turkey-rice": {
+    "file": "Chiayi turkey pilaf.jpg",
+    "crop": [
+      0.1,
+      0,
+      0.88,
+      0.9387
+    ]
+  },
+  "wheel-cake": {
+    "file": "2016-12-18 a street vendor making Imagawayaki, in Taiwan.jpg",
+    "crop": [
+      0.24,
+      0.25,
+      0.62,
+      0.745
+    ]
+  },
+  "winter-melon-tea": {
+    "file": "White Gourd and White Gourd Drink.JPG",
+    "crop": [
+      0.1,
+      0.04,
+      0.9,
+      0.96
+    ]
+  }
+}

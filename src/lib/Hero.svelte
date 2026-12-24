@@ -6,15 +6,18 @@
   interface Props {
     maxDare: Level;
     shown: number;
+    /** Every card on the page. */
     total: number;
+    /** How many of those cards are restaurants. */
+    places: number;
     onDare: (level: Level) => void;
     onCategory: (id: CategoryId) => void;
     onVisible: (visible: boolean) => void;
   }
-  const { maxDare, shown, total, onDare, onCategory, onVisible }: Props = $props();
+  const { maxDare, shown, total, places, onDare, onCategory, onVisible }: Props = $props();
 
   /** How far each sign hangs down, so the row reads as a street and not a menu bar. */
-  const drops = [14, 52, 26, 66, 8, 40];
+  const drops = [14, 52, 26, 66, 8, 40, 20];
 
   function watchSigns(nav: HTMLElement) {
     const observer = new IntersectionObserver(([entry]) => onVisible(entry.isIntersecting));
@@ -44,8 +47,8 @@
     <span class="en">Taiwan must-eat</span>
   </h1>
   <p class="intro">
-    {total} dishes from the street, the night market and the breakfast shop. See what it is, learn how
-    to say it, then find it near you.
+    {total - places} dishes from the street, the night market and the breakfast shop, plus {places} restaurants.
+    See what it is, learn how to say it, then find it near you.
   </p>
 
   <DarePicker value={maxDare} {shown} {total} onChange={onDare} />
@@ -54,25 +57,21 @@
 <style>
   header {
     padding: 0 var(--edge) 28px;
-    /* The small glazed tiles that cover half the buildings in Taiwan. */
-    background:
-      linear-gradient(var(--grout) 0 0) 0 0 / 34px 2px repeat-x,
-      repeating-linear-gradient(var(--grout) 0 2px, transparent 2px 15px),
-      repeating-linear-gradient(90deg, var(--grout) 0 2px, transparent 2px 34px),
-      var(--tile);
+    background: var(--tiles);
   }
 
   nav {
     display: flex;
-    gap: 7px;
+    gap: clamp(2px, 1.3vw, 7px);
     max-width: 460px;
     align-items: start;
   }
 
   button {
     position: relative;
-    flex: 1;
-    min-width: 0;
+    /* Sized by its own words, so “Breakfast” fits on a narrow phone. */
+    flex: 1 1 auto;
+    min-width: min-content;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -109,11 +108,11 @@
     font-size: clamp(30px, 9.2vw, 38px);
     line-height: 1;
     letter-spacing: 0.06em;
-    -webkit-text-stroke: 0.035em currentColor;
+    -webkit-text-stroke: var(--stroke, 0.035em) currentColor;
   }
 
   button .en {
-    font-size: 13px;
+    font-size: clamp(11.5px, 3.4vw, 13px);
     font-weight: 600;
     font-stretch: 75%;
     line-height: 1.05;

@@ -30,9 +30,9 @@
   </div>
   <p aria-live="polite">
     {#if shown === total}
-      Showing everything, all {total} dishes.
+      Showing everything.
     {:else}
-      Showing {shown} of {total} dishes, up to “{dareNames[value]}”.
+      Showing {shown} of {total}, up to “{dareNames[value]}”.
     {/if}
   </p>
 </fieldset>

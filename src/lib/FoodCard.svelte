@@ -1,19 +1,22 @@
 <script lang="ts">
-  import type { Food } from '../data/foods';
+  import { foods, type Food } from '../data/foods';
   import { dareNames, levels } from '../data/levels';
   import { photoUrl } from '../data/photos';
   import MapPin from './MapPin.svelte';
   import { mapsSearchUrl } from './maps';
 
   const { food }: { food: Food } = $props();
-  const photo = $derived(photoUrl(food.id));
+  const stand = $derived(foods.find((other) => other.id === food.photoOf));
+  const ownPhoto = $derived(photoUrl(food.id));
+  const photo = $derived(ownPhoto ?? (stand && photoUrl(stand.id)));
 </script>
 
 <article aria-labelledby="{food.id}-name">
   <div class="photo">
     {#if photo}
-      <img src={photo} alt={food.en} width="900" height="720" loading="lazy" decoding="async" />
+      <img src={photo} alt={(!ownPhoto && stand?.en) || food.en} width="900" height="720" loading="lazy" decoding="async" />
     {/if}
+    {#if food.tag}<p class="tag">{food.tag}</p>{/if}
   </div>
   <p class={['sign zh', food.zh.length > 5 && 'long']} lang="zh-Hant-TW">{food.zh}</p>
 
@@ -43,6 +46,7 @@
     </a>
 
     <p class="what">{food.what}</p>
+    {#if photo && !ownPhoto}<p class="stand-in">The photo shows the dish at another shop.</p>{/if}
   </div>
 
   {#if food.note || food.shops}
@@ -56,7 +60,7 @@
               <a href={mapsSearchUrl(shop.zh)} target="_blank" rel="noopener">
                 <MapPin />
                 <span class="zh" lang="zh-Hant-TW">{shop.zh}</span>
-                {shop.en}
+                {shop.en ?? ''}
               </a>
             </li>
           {/each}
@@ -74,10 +78,25 @@
   }
 
   .photo {
+    position: relative;
     aspect-ratio: 5 / 4;
     overflow: hidden;
     border-radius: 10px 10px 0 0;
-    background: var(--tile);
+    /* Without a photo, the sign hangs on the same tiled wall as at the top of the page. */
+    background: var(--tiles);
+  }
+
+  .tag {
+    position: absolute;
+    left: 10px;
+    bottom: 10px;
+    padding: 4px 9px 5px;
+    border-radius: 4px;
+    background: var(--card);
+    color: var(--bottle);
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.2;
   }
 
   img {
@@ -100,7 +119,7 @@
     font-size: 38px;
     line-height: 1;
     letter-spacing: 0.04em;
-    -webkit-text-stroke: 0.035em currentColor;
+    -webkit-text-stroke: var(--stroke, 0.035em) currentColor;
   }
 
   .sign.long {
@@ -203,6 +222,12 @@
 
   .what {
     margin-top: 13px;
+  }
+
+  .stand-in {
+    margin-top: 6px;
+    font-size: 15px;
+    color: var(--ink-soft);
   }
 
   /* The pink paper slip you tick your order on in small restaurants. */

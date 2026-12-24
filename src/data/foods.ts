@@ -2,8 +2,10 @@ import type { CategoryId } from './categories';
 import type { Level } from './levels';
 
 export interface Shop {
+  /** The name to search on Google Maps. */
   zh: string;
-  en: string;
+  /** Leave out when the sign is already in English. */
+  en?: string;
 }
 
 export interface Food {
@@ -24,6 +26,10 @@ export interface Food {
   note?: string;
   /** 推薦店家. Each one becomes a button that searches Google Maps. */
   shops?: Shop[];
+  /** A short plaque on the photo, for something worth knowing at a glance. */
+  tag?: string;
+  /** Without a photo of its own, borrow this dish's photo. The card says so. */
+  photoOf?: string;
   /** What to search on Google Maps when `zh` alone finds the wrong places. */
   mapQuery?: string;
 }
@@ -147,7 +153,7 @@ export const foods: Food[] = [
     en: 'Grilled squid',
     recommend: 3,
     dare: 2,
-    what: 'Whole squid grilled over charcoal and brushed with a sweet and spicy sauce.',
+    what: 'Whole squid on a stick, grilled over charcoal and brushed with a sweet and spicy sauce. Some stalls deep-fry it instead, like this one in Tamsui.',
   },
   {
     id: 'fresh-spring-roll',
@@ -507,13 +513,13 @@ export const foods: Food[] = [
   {
     id: 'grass-jelly',
     category: 'sweets',
-    zh: '燒仙草',
-    pinyin: 'shāo xiāncǎo',
-    en: 'Hot grass jelly',
+    zh: '仙草',
+    pinyin: 'xiāncǎo',
+    en: 'Grass jelly',
     recommend: 4,
     dare: 2,
-    what: 'A warm, black herbal jelly soup with peanuts, taro balls and red beans.',
-    note: 'A winter dessert. It starts as a liquid and sets while you eat it.',
+    what: 'A black, slightly bitter herbal jelly. In summer it comes with shaved ice, tapioca pearls and taro balls.',
+    note: 'In winter, look for 燒仙草 (shāo xiāncǎo). It is served hot as a thick soup, and it sets while you eat it.',
   },
 
   // ───────────── 飲料 ─────────────
@@ -539,9 +545,11 @@ export const foods: Food[] = [
     zh: '木瓜牛奶',
     pinyin: 'mùguā niúnǎi',
     en: 'Papaya milk',
-    recommend: 4,
+    recommend: 5,
     dare: 1,
     what: 'Ripe papaya blended with cold milk. Thick, sweet and a very Taiwanese combination.',
+    note: 'I really recommend this one, and you do not need a night market for it. Look in the fridge at 7-Eleven for the Uni-President papaya milk: 統一木瓜牛乳 (Tǒngyī mùguā niúrǔ).',
+    shops: [{ zh: '7-ELEVEN' }],
   },
   {
     id: 'winter-melon-tea',
@@ -574,5 +582,129 @@ export const foods: Food[] = [
     dare: 4,
     what: 'A dark, minty brew of wild herbs that people drink to cool down in summer.',
     note: 'If the sign says 苦茶 (kǔ chá), that is a different drink, and it is seriously bitter.',
+  },
+
+  // ───────────── 餐廳 ─────────────
+  // 這一區的 zh 是店名，`what` 介紹這家店，`note` 寫點什麼、要注意什麼。
+  {
+    id: 'din-tai-fung',
+    category: 'restaurants',
+    zh: '鼎泰豐',
+    pinyin: 'Dǐngtàifēng',
+    en: 'Din Tai Fung',
+    recommend: 5,
+    dare: 1,
+    what: 'The Taipei restaurant that made soup dumplings famous around the world. Spotless, friendly and very easy for a first visit.',
+    note: 'I really recommend it. Start with the pork soup dumplings: 小籠包 (xiǎolóngbāo). Expect a wait at mealtimes, so take a number and go for a walk.',
+  },
+  // 黃仁勳來台灣時，新聞報導他去過的店
+  {
+    id: 'niu-er',
+    category: 'restaurants',
+    zh: '牛耳精緻麵館',
+    pinyin: "Niú'ěr jīngzhì miànguǎn",
+    en: 'Niu Er Beef Noodles',
+    recommend: 4,
+    dare: 1,
+    tag: 'Jensen Huang ate here',
+    photoOf: 'beef-noodle-soup',
+    what: 'A small beef noodle shop in a quiet lane near Xihu metro station in Taipei. Jensen Huang, the head of Nvidia, keeps coming back to it.',
+    note: 'Order the braised noodles with half beef, half tendon: 紅燒半筋半肉麵 (hóngshāo bànjīn bànròu miàn). Opening hours are short, so check the map before you go.',
+  },
+  {
+    id: 'li-yuan',
+    category: 'restaurants',
+    zh: '犂園湯包館',
+    pinyin: 'Líyuán tāngbāo guǎn',
+    en: 'Li Yuan Soup Dumplings',
+    recommend: 4,
+    dare: 1,
+    tag: 'Jensen Huang ate here',
+    photoOf: 'soup-dumplings',
+    what: 'A neighbourhood soup dumpling restaurant near Nanjing Fuxing metro station in Taipei. Plainer and cheaper than Din Tai Fung.',
+    note: 'After the soup dumplings, try the pan-fried dumplings: 鍋貼 (guōtiē). Bring cash and book ahead.',
+  },
+  {
+    id: 'hua-niang',
+    category: 'restaurants',
+    zh: '花娘小館',
+    pinyin: 'Huāniáng xiǎoguǎn',
+    en: 'Hua Niang Bistro',
+    recommend: 4,
+    dare: 2,
+    tag: 'Jensen Huang ate here',
+    what: 'Sichuan-style home cooking for sharing, in Taipei. Expect chilli, garlic and a lot of rice.',
+    note: 'Order 蒼蠅頭 (cāngyíng tóu). The name means “fly heads”, but it is only minced pork, chives and black beans. You need a booking.',
+  },
+  {
+    id: 'brick-kiln',
+    category: 'restaurants',
+    zh: '磚窯',
+    pinyin: 'Zhuānyáo',
+    en: 'Brick Kiln',
+    recommend: 4,
+    dare: 1,
+    tag: 'Jensen Huang ate here',
+    what: 'Old-style Taiwanese dishes in a dining room dressed up like old Taiwan. This is where Jensen Huang takes the bosses of Taiwan’s tech companies to dinner.',
+    note: 'Share a big pot of taro and rice noodle soup: 芋頭米粉湯 (yùtóu mǐfěn tāng).',
+    mapQuery: '磚窯古早味懷舊餐廳',
+  },
+  {
+    id: 'fu-ba-wang',
+    category: 'restaurants',
+    zh: '富霸王豬腳',
+    pinyin: 'Fùbàwáng zhūjiǎo',
+    en: 'Fu Ba Wang Pork Knuckles',
+    recommend: 4,
+    dare: 3,
+    tag: 'Jensen Huang ate here',
+    what: 'Pork knuckle and trotters braised in soy sauce until they wobble, served with rice. Near Songjiang Nanjing metro station in Taipei.',
+    note: 'The meaty top part, 腿庫 (tuǐkù), sells out first, so go before noon.',
+  },
+  // 其他名店
+  {
+    id: 'shin-yeh',
+    category: 'restaurants',
+    zh: '欣葉台菜',
+    pinyin: 'Xīnyè táicài',
+    en: 'Shin Yeh',
+    recommend: 4,
+    dare: 1,
+    what: 'Classic Taiwanese home cooking at a proper table, in Taipei since 1977. Dishes are for sharing, so bring friends.',
+    note: 'Order the thick omelette with dried radish: 菜脯蛋 (càifǔ dàn). It is what they are known for.',
+  },
+  {
+    id: 'fu-hang',
+    category: 'restaurants',
+    zh: '阜杭豆漿',
+    pinyin: 'Fùháng dòujiāng',
+    en: 'Fu Hang Soy Milk',
+    recommend: 4,
+    dare: 1,
+    what: 'The most famous breakfast shop in Taipei, upstairs in Huashan Market. Soy milk, fried dough sticks and flatbread baked on the spot.',
+    note: 'It is open in the morning only, and the line can take an hour at weekends. Bring cash, and check the opening days on the map first.',
+  },
+  {
+    id: 'formosa-chang',
+    category: 'restaurants',
+    zh: '鬍鬚張',
+    pinyin: 'Húxū Zhāng',
+    en: 'Formosa Chang',
+    recommend: 4,
+    dare: 1,
+    what: 'A fast-food chain for braised pork rice. Look for the sign with the bearded man.',
+    note: 'An easy first try if a street stall feels like too much. Order the braised pork rice: 魯肉飯 (lǔròu fàn).',
+  },
+  {
+    id: 'du-hsiao-yueh',
+    category: 'restaurants',
+    zh: '度小月',
+    pinyin: 'Dù Xiǎoyuè',
+    en: 'Du Hsiao Yueh',
+    recommend: 4,
+    dare: 1,
+    what: 'Danzai noodles from Tainan, sold since 1895. A small bowl of noodles with minced pork and a shrimp on top.',
+    note: 'The bowls are small on purpose, so order a few side dishes as well.',
+    mapQuery: '度小月擔仔麵',
   },
 ];

@@ -50,6 +50,7 @@
   {maxDare}
   {shown}
   total={foods.length}
+  places={foods.filter((food) => food.category === 'restaurants').length}
   onDare={setMaxDare}
   onCategory={goTo}
   onVisible={(visible) => (heroVisible = visible)}

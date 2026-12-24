@@ -17,7 +17,7 @@
       aria-current={category.id === current ? 'true' : undefined}
       onclick={() => onCategory(category.id)}
     >
-      <span class="zh" lang="zh-Hant-TW">{category.zh}</span>
+      <span class="zh" lang="zh-Hant-TW">{'tabZh' in category ? category.tabZh : category.zh}</span>
       <span class="en">{category.tab}</span>
     </button>
   {/each}
