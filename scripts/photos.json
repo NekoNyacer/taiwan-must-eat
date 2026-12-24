@@ -27,12 +27,12 @@
     ]
   },
   "bubble-tea": {
-    "file": "Pearl Milk Tea in Chun Shui Tang.jpg",
+    "file": "50 Lan Bubble Tea 20061226.jpg",
     "crop": [
-      0.05,
-      0.2,
-      0.95,
-      0.57
+      0,
+      0.3,
+      1,
+      0.6
     ]
   },
   "century-egg-tofu": {
@@ -53,24 +53,6 @@
       1
     ]
   },
-  "coffin-bread": {
-    "file": "Coffin sandwich, Dec 06.JPG",
-    "crop": [
-      0.03,
-      0,
-      0.9375,
-      1
-    ]
-  },
-  "danzai-noodles": {
-    "file": "Danzi noodle, Tainan, Taiwan.jpg",
-    "crop": [
-      0.16,
-      0,
-      0.82,
-      0.875
-    ]
-  },
   "din-tai-fung": {
     "file": "TW 台灣 Taiwan 台北 Taipei 大安區 Da'An 信義路二段 Xinyi Road 鼎泰豐 Din Tai Fung Restaurant food March 2024 R12S 125.jpg",
     "crop": [
@@ -78,15 +60,6 @@
       0.575,
       0.5,
       0.3
-    ]
-  },
-  "du-hsiao-yueh": {
-    "file": "Danzi noodle, Tainan, Taiwan.jpg",
-    "crop": [
-      0.3,
-      0.1,
-      0.6,
-      0.64
     ]
   },
   "duck-head": {
